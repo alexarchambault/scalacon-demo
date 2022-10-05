@@ -1,7 +1,5 @@
 //> using scala "2.13"
 //> using lib "com.lihaoyi::os-lib:0.8.1"
-//> using publish.organization "io.github.alexarchambault.test"
-//> using publish.repository "sonatype-s01"
 
 object Ls {
   def main(args: Array[String]): Unit = {
