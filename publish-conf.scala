@@ -1,0 +1,6 @@
+//> using publish.name "scalacon-demo"
+//> using publish.license "Apache-2.0"
+//> using publish.url "https://github.com/alexarchambault/scalacon-demo"
+//> using publish.versionControl "github:alexarchambault/scalacon-demo"
+//> using publish.developer "Alex Archambault||https://github.com/alexarchambault"
+//> using publish.computeVersion "git:tag"

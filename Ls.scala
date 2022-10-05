@@ -1,7 +1,6 @@
 //> using scala "2.13"
 //> using lib "com.lihaoyi::os-lib:0.8.1"
 //> using publish.organization "io.github.alexarchambault.test"
-//> using publish.version "0.1.0"
 //> using publish.repository "sonatype-s01"
 
 object Ls {
